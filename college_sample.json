@@ -1,0 +1,15 @@
+{
+  "science": [
+    {"name":"Govt Degree College Srinagar","district":"Srinagar","courses":["B.Sc Physics","B.Sc CS"]},
+    {"name":"Govt Degree College Jammu","district":"Jammu","courses":["B.Sc Math","B.Sc Chemistry"]}
+  ],
+  "arts": [
+    {"name":"Govt Degree College Anantnag","district":"Anantnag","courses":["B.A History","B.A English"]}
+  ],
+  "commerce": [
+    {"name":"Govt Degree College Kathua","district":"Kathua","courses":["B.Com","BBA"]}
+  ],
+  "vocational": [
+    {"name":"GDC Vocational Pulwama","district":"Pulwama","courses":["Diploma in IT","Diploma in Hospitality"]}
+  ]
+}
